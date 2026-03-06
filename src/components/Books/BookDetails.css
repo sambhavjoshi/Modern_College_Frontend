@@ -1,0 +1,99 @@
+.detailsContainer{
+    margin:5% 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+   /* align-items: center;*/
+}
+
+.details{
+    margin: 0.6vmax;
+}
+
+.prefix{
+    font-size: 1.2vmax;
+    font-weight: bold;
+    color:rgb(61, 61, 61);
+}
+
+.pref{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1.5vmax;
+    margin-top: 1.5vmax;
+    margin-left: 30vmax;
+}
+
+.imagesStaff{
+    margin-left: 15vmax !important; 
+    width: 50vmax !important;
+}
+
+.value{
+    font-size: 1.1vmax;
+}
+
+.feeBtn{
+    font-size: 1.1vmax;
+    padding: 0.5em 2em;
+    border: transparent;
+    box-shadow: 2px 2px 4px rgba(0,0,0,0.4);
+    background: dodgerblue;
+    color: white;
+    border-radius: 4px;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.feeBtn:hover {
+    background: rgb(2,0,36);
+    background: linear-gradient(90deg, rgba(30,144,255,1) 0%, rgba(0,212,255,1) 100%);
+}
+
+.feeBtn:active {
+    transform: translate(0em, 0.2em);
+   }
+
+
+   .fineBtn2 {
+    margin-left: 30vmax;
+    background-color: initial;
+    background-image: linear-gradient(-180deg, #FF7E31, #E62C03);
+    border-radius: 0.4vmax;
+    box-shadow: rgba(0, 0, 0, 0.1) 0 0.15vmax 0.3vmax;
+    color: #FFFFFF;
+    cursor: pointer;
+    font-size: 1vmax;
+    font-family: Inter,-apple-system,system-ui,Roboto,"Helvetica Neue",Arial,sans-serif;
+    height: 2.2vmax;
+    outline: 0;
+    overflow: hidden;
+    position: relative;
+    text-align: center;
+    width: 15%;
+    z-index: 9;
+    border: 0;
+    transition: all linear .2s;
+    padding: 0 0.4vmax;
+  /*  margin-bottom: 1vmax;*/
+  }
+  
+  .fineBtn2:hover {
+    box-shadow: rgba(253, 76, 0, 0.5) 0 0.23vmax 0.68vmax;
+  }
+  
+.greenClasss{
+    font-size: 1.1vmax;
+    font-style: italic;
+    font-family: cursive;
+    margin: 1% 5%;
+    padding-top: 0.7vmax;
+    color: rgb(16, 224, 16);
+}
+.redClasss{
+    font-size: 1.1vmax;
+    font-style: italic;
+    font-family: cursive;
+    margin: 1% 5%;
+    padding-top: 0.7vmax;
+    color:#ec421c
+}

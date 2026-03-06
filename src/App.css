@@ -1,38 +1,555 @@
-.App {
-  text-align: center;
+body {
+  padding: 0;
+  margin: 0;
+  background-color: rgb(255, 255, 255);
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.cardUPR{
+  margin-bottom: 2vmax !important;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+.loginForm {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: auto;
+  padding: 2vmax;
+  justify-content: space-evenly;
+  height: 70%;
+  transition: all 0.5s;
+}
+
+.loginForm > div > input{
+  padding: 1vmax 2vmax !important;
+  padding-right: 1vmax !important;
+  width: 100%;
+  height: 3vmax;
+  box-sizing: border-box;
+  margin: 0.7vmax;
+  border: 1px solid rgba(0, 0, 0, 0.267);
+  border-radius: 4%;
+  font: 300 0.9vmax cursive;
+  outline: none;
+  color:rgba(0, 0, 0, 0.816);
+}
+
+.input-container {
+  position: relative; /* Allows absolute positioning of the icon */
+}
+
+.input-container > input {
+  height: 3vmax;
+  border: none;
+  outline: none;
+  padding: 1vmax 2vmax;
+  padding-right: 1vmax;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0.7vmax;
+  border: 1px solid rgba(0, 0, 0, 0.267);
+  font: 300 0.9vmax cursive;
+  color:rgba(0, 0, 0, 0.816);
+}
+
+.icon-container {
+  position: absolute;
+  right: 0.2vmax;
+  top: 0vmax;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2vmax;
+  height: 100%; /* Ensures the icon is vertically centered */
+}
+
+  .icons{
+    transform: translateY(-200%);
   }
-}
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.dashboard{
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  width: 100%;
 }
 
-.App-link {
-  color: #61dafb;
+.productListContainer{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 2vmax;
+  margin-left: 3vmax;
+  margin-right: 3vmax;
+  width: 90%;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+#productListHeading{
+  margin-bottom: 1.6vmax;
+}
+
+.filters{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.filterDiv{
+   display: flex;
+   flex-direction: column;
+   width: 8vmax;
+   margin-right: 1.5vmax;
+}
+
+.filterDiv > input,select{
+  margin-top: 0.3vmax !important;
+}
+
+.smallContainer{
+  width: 6vmax !important; 
+}
+
+.largeContainer{
+  width: 12vmax;
+}
+
+.nameContainer{
+  width: 15vmax;
+}
+
+.filterButtons{
+  flex-direction: row !important;
+  margin-left: 4vmax;
+}
+
+.filterButtons button{
+  height: 2.2vmax;
+  width: 6vmax !important;
+  margin: 1vmax;
+  font-size: 1vmax;
+  padding: 0.2vmax;
+  font-weight: 600;
+  transition: all linear 0.2s;
+}
+.applyButton{
+    margin-right: 0.7vmax !important;
+    background-color: rgb(18, 93, 198);
+    color: white;
+    border: none;
+}
+
+.applyButton:hover{
+  background-color: blue;
+}
+
+.resetButton{
+  margin-left: 0.7vmax !important;
+  border: 2px solid rgb(101, 160, 243);
+  color: rgb(101, 160, 243);
+  background-color: rgba(255, 255, 255, 0);
+}
+
+.resetButton:hover{
+  background-color: rgb(242, 242, 242);
+}
+
+.headings{
+  font-size: 1vmax;
+  color: rgba(29, 28, 28, 0.86);
+}
+
+#cell-1-undefined{
+  max-width: 1vmax;
+}
+
+.rlinks{
+text-decoration: none;
+}
+
+.cellData{
+  font-size: 0.8vmax;
+  font-family:Arial, Helvetica, sans-serif;
+  font-weight: 400;
+  overflow: scroll;
+}
+
+.cellLink{
+  text-decoration: none;
+  font-size: 0.8vmax;
+  color:#367AF6;
+  font-style: italic;
+  font-weight: bold;
+}
+
+.cellLink:hover{
+  color:#0742ae;
+}
+
+
+.butn {
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0.25vmax 1.3vmax;
+font-family: Arial, Helvetica, sans-serif;
+border-radius: 0.6vmax;
+border: none;
+/* line-height: 1.15;*/
+color: #fff !important;
+font-size: 0.9vmax;
+/*background: linear-gradient(180deg, #4B91F7 0%, #367AF6 100%);*/
+background-color: #367AF6;
+ background-origin: border-box;
+box-shadow: 0px 0.05vmax 0.15vmax rgba(54, 122, 246, 0.25), inset 0px 0.08vmax 0px -0.025vmax rgba(255, 255, 255, 0.2);
+user-select: none;
+-webkit-user-select: none;
+touch-action: manipulation;
+}
+
+.butn:hover {
+  transition: all .5s ease;
+  box-shadow: 0 0 0 0 #656fde, 0 0 0 0.1vmax #656fde;
+  background-color: #656fde;
+  outline: 0;
+  cursor: pointer;
+}
+
+
+.delBtn{
+  display: inline-block;
+  outline: none;
+  cursor: pointer;
+  font-size: 0.9vmax;
+  padding: 0 1vmax;
+  height: 2vmax;
+  max-height: 2vmax;
+  background: none;
+  font-weight: 700;
+  border: 0;
+  border-radius: 0;
+  color: #D92736;
+  transition-timing-function: ease-in-out;
+  transition-duration: 150ms;
+  box-shadow: none;
+
+}
+
+.delBtn:hover{
+  background: #F7F9FD;
+}
+
+.redClass{
+  color:#ea5353de !important;
+}
+
+.greenClass{
+  color:#19c021 !important;
+}
+
+.resultsPerPageBox{
+  display: flex;
+  flex-direction: column;
+}
+
+.resultsPerPageBox>select{
+  margin: 0.5vmax 0vmax;
+}
+
+.pagination{
+  margin: 1vmax;
+  display: flex;
+  justify-content:space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.feePayments{
+  margin-top: 2.5vmax;
+}
+
+.feePayments > a{
+  text-decoration: none;
+}
+.fees{
+  max-width: 25vmax;
+  background-color: rgb(230, 234, 234);
+  padding: 1vmax;
+  border-radius: 2%;
+  margin-bottom: 2.5vmax;
+}
+
+.bookReturnHeading{
+  border-bottom: 1px solid black;
+  margin-bottom: 2vmax;
+  padding-bottom: 0.7vmax;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+
+.books{
+  background-color: rgb(230, 234, 234);
+  margin-bottom: 2.5vmax;
+  padding-bottom: 1vmax;
+  max-width: 25vmax;
+}
+
+.booksToReturn > h5 {
+  border-bottom: 1px sloid black;
+}
+
+.fineBtn{
+  overflow: hidden;
+  position: relative;
+  text-align: center;
+  transition: all linear .2s;
+  margin-left:8vmax;
+}
+
+
+.heading , .headingb{
+  font-size: 1.2vmax;
+  margin: 0.5% 5%;
+}
+
+.spanD{
+  font-size:1.1vmax;
+  font-weight: bold;
+  color: rgb(65, 65, 65);
+}
+.spanFine{
+  color:rgb(222, 62, 62);
+  font-weight: bold;
+  font-size: 1.1vmax;
+}
+
+
+.spanPaid{
+  color:rgb(58, 212, 73);
+  font-weight: bold;
+  font-size: 1.1vmax;
+}
+
+.buttonContainer{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: left;
+}
+
+.buttonContainer > button {
+  margin-top: 1.5vmax;
+}
+
+
+
+
+/* for create pages*/
+
+.createHeaders{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.createHeaders > p{
+  font-weight: bold;
+  font-size: 1.7vmax;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgba(27, 26, 26, 0.797);
+  margin: 0 3vmax;
+}
+
+.createDivsContainer{
+  display: flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.createDivsContainer > div{
+  margin: 0 5vmax;
+}
+
+.createSingleContainer{
+  padding-right: 4vmax;
+  border-right: 1px solid rgb(132, 132, 132);
+}
+
+.createMultipleContainer{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.createMultipleContainer > button{
+  margin: 1vmax 0;
+}
+
+
+.documentsContainer{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.documentLinks{
+  margin-left: 1vmax;
+}
+
+.documentsDiv{
+  margin-bottom: 1vmax;
+}
+
+.documentBtn{
+  width: 6vmax;
+  height: 2.2vmax;
+  font-size: 1.2vmax;
+}
+
+.faded{
+  background-color:rgb(133, 133, 133) !important;
+}
+
+.pushRight{
+  margin-left: 12vmax !important;
+}
+
+.vmax1D{
+   margin-top: 1.5vmax;
+}
+
+.custom-label{
+  color: rgb(76, 75, 77);
+  margin-left: 1vmax;
+  font-weight: 400;
+}
+
+.wd20{
+  width: 20vmax !important;
+}
+
+.mrgnlft30{
+  margin-left: 30vmax;
+}
+
+
+@media (max-width: 700px) {
+  .cardUPR {
+    margin-bottom: 3vmax !important;
   }
-  to {
-    transform: rotate(360deg);
+
+  .loginForm {
+    padding: 1vmax;
+    justify-content: space-evenly;
+    height: 100%;
+    transition: all 0.5s;
+  }
+
+  .loginForm > div > input{
+    width: 100%;
+    height: 5vmax;
+    box-sizing: border-box;
+    margin: 0.7vmax;
+    border: 1px solid rgba(0, 0, 0, 0.267);
+    border-radius: 4%;
+    font-size: 4vmax !important;
+    outline: none;
+    color:rgba(0, 0, 0, 0.816);
+  }
+  
+  .input-container {
+    position: relative; /* Allows absolute positioning of the icon */
+  }
+  
+  .input-container > input {
+    height: 5vmax;
+    border: none;
+    outline: none;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0.7vmax;
+    border: 1px solid rgba(0, 0, 0, 0.267);
+    font-size: 4vmax;
+    color:rgba(0, 0, 0, 0.816);
+  }
+  
+  .icon-container {
+    position: absolute;
+    right: 0.2vmax;
+    top: 0vmax;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2vmax;
+    height: 100%; /* Ensures the icon is vertically centered */
+  }
+  
+    .icons{
+      transform: translateY(-200%);
+    }
+
+  .dashboard {
+    width: 100%;
+  }
+
+  .productListContainer {
+    width: 100%;
+    margin-left: 1vmax;
+    margin-right: 1vmax;
+  }
+
+  .filterDiv {
+    width: 18vmax !important;
+    margin-right: 1vmax;
+  }
+
+  .nameContainer {
+    width: 22vmax;
+  }
+
+  .filterButtons button {
+    height: 4vmax;
+    width: 12vmax !important;
+    font-size: 1vw !important;
+  }
+
+  .butn {
+    font-size: 1vw !important;
+  }
+
+  .delBtn {
+    font-size:1vw !important;
+  }
+
+  .pagination {
+    flex-direction: column;
+    margin: 1vw !important;
+  }
+
+  .fees {
+    max-width: 90%;
+  }
+
+  .books {
+    max-width: 90%;
+  }
+
+  .documentBtn {
+    width: 8vmax;
+    height: 3vmax;
+    font-size: 2vw !important;
+  }
+
+  .custom-label {
+    font-size: 3vw !important;
+  }
+
+  label{
+    font-size: 3vmax !important;
   }
 }

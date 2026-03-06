@@ -1,0 +1,214 @@
+.cardUPR {
+    display: flex;
+    flex-direction: column;
+     align-items: center;
+     justify-content: center;
+}
+
+.cardUPR >img{
+    height: 20vmax;
+}
+
+.checkb{
+  display: flex;
+  margin: 0.5vmax;
+  align-items: center;
+  justify-content: flex-start;
+  color: rgba(27, 26, 26, 0.797);
+  font-size: 1.1vmax;
+}
+
+.checkl{
+  padding: 0.5vmax 1vmax 0.5vmax 1vmax;
+  color: rgba(27, 26, 26, 0.797);
+  font-size: 1vmax;
+  font-weight: 600;
+}
+.checkl > input {
+  padding: 1vmax 5vmax;
+  padding-right: 1vmax;
+  margin-bottom: 0.5vmax;
+  width: 50%;
+  box-sizing: border-box;
+  border: 1px solid rgba(0, 0, 0, 0.267);
+  border-radius: 4px;
+  font: 300 0.9vmax cursive;
+  outline: none;
+  color:rgba(0, 0, 0, 0.816);
+}
+.checks{
+  color: rgba(27, 26, 26, 0.797);
+  font-size: 1vmax;
+  font-weight: 600;
+  margin-left: 2.5vmax;
+}
+
+.checks > input {
+  padding: 1vmax 5vmax;
+  padding-right: 1vmax;
+  margin-bottom: 1vmax;
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid rgba(0, 0, 0, 0.267);
+  border-radius: 4px;
+  font: 300 0.9vmax cursive;
+  outline: none;
+  color:rgba(0, 0, 0, 0.816);
+}
+
+#createProductFormImage {
+  width: 100%;
+  overflow: auto;
+}
+
+#createProductFormImage > img {
+  width: 20vmax;
+  margin: 0 0.5vmax;
+}
+
+#createProductFormFile > input {
+  display: flex;
+  padding: 0%;
+  width: 19vmax;
+  margin-left: 2vmax;
+}
+
+#createProductFormFile > input::file-selector-button {
+  cursor: pointer;
+  width: 100%;
+  height: 2.5vmax;
+  border: none;
+  margin: 0%;
+  font: 400 0.8vmax cursive;
+  transition: all 0.5s;
+  color: rgba(0, 0, 0, 0.816);
+  background-color: white;
+}
+
+#createProductFormFile > input::file-selector-button:hover {
+  background-color: rgb(235, 235, 235);
+}
+
+.loginForm {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: auto;
+  padding: 2vmax;
+  justify-content: space-evenly;
+  height: 70%;
+  transition: all 0.5s;
+}
+
+.loginForm > div > input
+{
+  padding: 1vmax 4vmax;
+  padding-right: 1vmax;
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid rgba(0, 0, 0, 0.267);
+  border-radius: 4px;
+  font: 300 0.9vmax cursive;
+  outline: none;
+  color:rgba(0, 0, 0, 0.816);
+}
+
+.loginForm > div > select {
+  padding: 0.9vmax 4.5vmax 0.9vmax 5vmax;
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid rgba(0, 0, 0, 0.267);
+  border-radius: 4px;
+  font: 300 0.9vmax cursive;
+  outline: none;
+  color:rgba(0, 0, 0, 0.816);
+  transform: translateX(0.7vmax);
+}
+
+
+.loginBtn {
+  align-items: center;
+  justify-content: center;
+  appearance: none;
+  background-image: radial-gradient(100% 100% at 100% 0, #5adaff 0, #5468ff 100%);
+  border: 0;
+  border-radius: 6px;
+  box-shadow: rgba(45, 35, 66, .4) 0 2px 4px,rgba(45, 35, 66, .3) 0 7px 13px -3px,rgba(58, 65, 111, .5) 0 -3px 0 inset;
+  box-sizing: border-box;
+  color: #fff;
+  cursor: pointer;
+  display: inline-flex;
+  font-family: "JetBrains Mono",monospace;
+  height: 2.2vmax;
+  justify-content: center;
+  line-height: 1;
+  list-style: none;
+  overflow: hidden;
+  padding:0.5vmax 0.5vmax;
+  position: relative;
+  text-align: left;
+  text-decoration: none;
+  transition: box-shadow .15s,transform .15s;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  white-space: nowrap;
+  will-change: box-shadow,transform;
+  font-size: 1.1vmax;
+  }
+
+  .loginBtn:hover {
+    box-shadow: rgba(45, 35, 66, .4) 0 4px 8px, rgba(45, 35, 66, .3) 0 7px 13px -3px, #3c4fe0 0 -3px 0 inset;
+  } 
+  
+  .loginBtn:active {
+    box-shadow: #3c4fe0 0 3px 7px inset;
+  }
+
+  .loginBtn:focus {
+    box-shadow: #3c4fe0 0 0 0 1.5px inset, rgba(45, 35, 66, .4) 0 2px 4px, rgba(45, 35, 66, .3) 0 7px 13px -3px, #3c4fe0 0 -3px 0 inset;
+  }
+
+  .updatePss{
+    margin-bottom: 2vmax;
+    font-weight: bold;
+  }
+
+
+  @media (max-width: 430px) {
+    .cardUPR > img {
+        height: 35vmax;
+    }
+
+    .checkb {
+        font-size: 2vmax;
+    }
+
+    .checkl, .checks {
+        font-size: 1.8vmax;
+    }
+
+    .checkl > input, .checks > input {
+        padding: 2vmax;
+        font-size: 1.8vmax;
+    }
+
+    .loginForm {
+        padding: 3vmax;
+    }
+
+    .loginForm > div > input, .loginForm > div > select {
+        padding: 2vmax;
+        font-size: 1.8vmax;
+    }
+
+    .loginBtn {
+        height: 4vmax;
+        padding: 1vmax;
+        font-size: 2vmax;
+    }
+
+    .updatePss {
+        font-size: 1.8vmax;
+    }
+}

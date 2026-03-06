@@ -1,0 +1,23 @@
+.resetL{
+width:35%;
+height: 4vmax;
+border-radius: 12px;
+border: none;
+cursor: pointer;
+align-items: center;
+justify-content: center;
+display: flex;
+background-color: rgb(245, 213, 155);
+}
+.resetL > svg{
+    color:rgb(243, 72, 72);
+    width: 2vmax;
+    height: 2vmax;
+}
+
+.resetL > span{
+    font-size: 1.5vmax;
+    padding-left: 0.7vmax;
+    font-weight: bold;
+    color: rgb(243, 72, 72);
+}

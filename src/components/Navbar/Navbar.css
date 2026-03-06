@@ -1,0 +1,76 @@
+.navbar {
+  background: rgb(36, 49, 232);
+  height: 5vmax;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.2rem;
+}
+
+.linkContainer{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.linkHolders{
+   height: 100%;
+}
+
+.linkHolders:hover{
+  background-color: rgb(27, 27, 168);
+}
+
+.selected{
+  border-bottom: 0.2vmax solid gold;
+}
+
+.selected>a{
+  color: gold !important;
+}
+
+.linkHolders>a{
+  margin : 0vmax 2vmax;
+  text-decoration: none;
+  color: white;
+  transition: all linear 0.2s;
+  font-size: 1.1vmax;
+}
+
+.linkHolders>a:hover{
+  color: gold;
+}
+
+.collegeName{
+  margin-left:2vmax;
+  max-width: 18vmax;
+  color: white;
+  font-weight: bolder;
+}
+
+
+@media (max-width: 600px) {
+  .navbar {
+    height: 8vmax; 
+    font-size: 1.5vw !important;
+  }
+
+  .linkHolders > a {
+    margin: 0vmax 1vmax;
+    font-size: 1.5vw !important;
+  }
+
+  .collegeName {
+    margin-left: 1.5vmax;
+    max-width: 25vmax; /* Adjust font size for readability */
+    font-size: 1.5vw !important;
+  }
+
+  .linkHolders {
+    padding: 0; /* Remove padding for a cleaner look */
+  }
+
+  .selected {
+    border-bottom: 0.3vmax solid gold; /* Keep this visually clear */
+  }
+}
